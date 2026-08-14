@@ -5,15 +5,15 @@ This is a deployment change for the Phase 1 Prospecting OS. It does not add Phas
 ## Target architecture
 
 ```text
-Phone browser -> HTTPS + console login -> Render Sales Console -> Render PostgreSQL
-Phone ChatGPT/Codex -> Codex Cloud -> private GitHub repository -> Render PostgreSQL
+Phone browser -> HTTPS + console login -> Render Sales Console -> Neon PostgreSQL
+Phone ChatGPT/Codex -> Codex Cloud -> private GitHub repository -> Neon PostgreSQL
 ```
 
 The repository remains the software source of truth. PostgreSQL is the operational CRM source of truth. SQLite remains available for tests and offline recovery only; production database files and real prospect packets are ignored by Git.
 
 ## Hosting choice and cost gate
 
-`render.yaml` declares one free Python web service and the smallest persistent Render PostgreSQL compute plan (`basic-256mb`). The web service may cold-start after inactivity; the CRM data remains in paid PostgreSQL. Do not choose Render's expiring free PostgreSQL tier for production. Review Render's current database compute and storage price before creating the Blueprint.
+`render.yaml` declares one free Python web service and accepts an external PostgreSQL `DATABASE_URL`. Use a Neon Free project for the lightweight Phase 1 CRM; it has no time limit or card requirement, and its 0.5 GB allowance is ample for the current dataset. The Render web service may cold-start after inactivity, but the database remains hosted separately and persists across restarts and deploys. Do not create Render's paid or 30-day-expiring PostgreSQL database.
 
 No cloud resource is provisioned until the operator approves the provider/account and any displayed recurring charge.
 
@@ -51,13 +51,13 @@ For commands that must operate on production, add the external, TLS-required Pos
 
 Required production variables are `DATABASE_URL`, `CONSOLE_USERNAME`, `CONSOLE_PASSWORD`, and `CSRF_SECRET`. `PORT` is supplied by Render. A real value must never be stored in Git.
 
-## Render deployment
+## Neon database and Render deployment
 
-1. In Render, create a Blueprint from the private GitHub repository.
-2. Review the web/database plans before applying it.
-3. Enter a non-identifying console username and a unique password when prompted. Render generates `CSRF_SECRET`.
+1. Create a Neon Free project without adding a payment method and copy its pooled, TLS-required PostgreSQL connection string.
+2. In Render, create a Blueprint from the private GitHub repository. Confirm that it proposes only one **Free** web service and no Render database.
+3. Enter the Neon connection string as `DATABASE_URL`, a non-identifying console username, and a unique password when prompted. Render generates `CSRF_SECRET`.
 4. Confirm the web service health check reaches `/health` and the root URL returns `401` without credentials.
-5. Run the one-time migration from a trusted environment:
+5. Run the one-time migration from a trusted environment with `DATABASE_URL` supplied privately:
 
 ```bash
 python scripts/migrate_sqlite_to_postgres.py --source data/validation-20.db
@@ -89,6 +89,6 @@ Open ChatGPT on Android/iOS, open Codex, select the private GitHub repository/en
 
 ## Backups
 
-Keep the existing ignored offline SQLite backups until the PostgreSQL migration and restore verification are complete. Paid Render PostgreSQL provides continuous point-in-time recovery; on a Hobby workspace the recovery window is three days. Render on-demand logical exports are retained for seven days unless downloaded to private storage. Create an export before migrations or material deployment changes, download any backup needed beyond seven days into encrypted private storage, and test a restore periodically. Never commit a database export.
+Keep the existing ignored offline SQLite backups until the PostgreSQL migration and restore verification are complete. Neon Free currently provides a short restore window rather than durable long-term backups, so retain an encrypted offline export and refresh it before migrations or material deployment changes. Never commit a database export or connection string.
 
 Agent Reach was investigated and deliberately not installed; see [the security assessment](agent-reach-assessment.md). Gmail synchronization remains deferred.
