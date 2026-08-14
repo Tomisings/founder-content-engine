@@ -1,0 +1,17 @@
+{
+  "name": "Founder Content Engine Pilot",
+  "price_usd": 500,
+  "delivery_hours": 72,
+  "campaign_end": "2026-08-31",
+  "revenue_goals_usd": {"floor": 500, "primary": 1000, "strong": 1500, "stretch": 2000},
+  "deliverables": [
+    "8-10 LinkedIn posts",
+    "3 carousel concepts",
+    "5 X posts or threads",
+    "3 short-form video scripts",
+    "hooks and CTAs",
+    "14-day publishing calendar",
+    "concise Founder Content Playbook"
+  ]
+}
+

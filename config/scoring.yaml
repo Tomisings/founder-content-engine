@@ -1,0 +1,11 @@
+{
+  "categories": {
+    "commercial": {"max": 25, "components": {"clear_offer": 10, "founder_led": 5, "active_business": 5, "economic_signal": 5}},
+    "content": {"max": 30, "components": {"long_form": 10, "recent_activity": 5, "repurposing_gap": 10, "distribution_inconsistency": 5}},
+    "source": {"max": 15, "components": {"strong_ideas": 5, "expertise": 5, "substance": 5}},
+    "reachability": {"max": 15},
+    "timing": {"max": 15}
+  },
+  "grades": {"A": 80, "B": 65, "C": 0}
+}
+

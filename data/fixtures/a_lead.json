@@ -1,0 +1,77 @@
+{
+  "prospect": {
+    "first_name": "Jane",
+    "last_name": "Doe",
+    "company": "Fixture AI",
+    "title": "Founder",
+    "niche": "AI implementation consulting",
+    "website": "https://fixture-ai.example.com",
+    "linkedin_url": "https://www.linkedin.com/in/jane-doe-fixture",
+    "offer": "AI implementation consulting (fixture data)",
+    "preferred_contact_channel": "linkedin",
+    "discovery_source": "controlled fixture",
+    "discovery_url": "https://fixture-ai.example.com/discovery",
+    "reason_discovered": "Commercial AI consultant with long-form educational content.",
+    "batch": "fixture-2026-08-14",
+    "confidence": "High"
+  },
+  "research": {
+    "source_content_url": "https://fixture-ai.example.com/videos/implementation-guide",
+    "source_content_title": "A Practical AI Implementation Guide",
+    "source_content_date": "2026-08-11",
+    "source_content_type": "video",
+    "source_content_location": "00:08:20-00:13:40",
+    "commercial_evidence": "Fixture service page states that the company offers AI implementation consulting.",
+    "content_gap": "The fixture models substantial video ideas with only promotional social links and no standalone lesson posts.",
+    "opportunity": "Turn the implementation framework into standalone authority posts and a concise carousel concept.",
+    "personalization_angle": "Reference the implementation-risk framework rather than offering generic content help.",
+    "timing_reason": "The fixture source was published three days before the controlled test date.",
+    "fit_reason": "They are a fit because the fixture represents an active commercial AI expert with substantive recent source material and an evidence-backed distribution gap.",
+    "next_action": "Human review and send"
+  },
+  "evidence": [
+    {
+      "claim_type": "fact",
+      "claim": "The controlled fixture publishes a long-form AI implementation video.",
+      "source_url": "https://fixture-ai.example.com/videos/implementation-guide",
+      "source_title": "A Practical AI Implementation Guide",
+      "source_date": "2026-08-11",
+      "source_location": "00:08:20-00:13:40",
+      "observed_behavior": "A detailed implementation-risk framework is presented.",
+      "confidence": "High"
+    },
+    {
+      "claim_type": "inference",
+      "claim": "The source could support multiple standalone authority-content pieces.",
+      "source_url": "https://fixture-ai.example.com/videos/implementation-guide",
+      "confidence": "High"
+    },
+    {
+      "claim_type": "recommendation",
+      "claim": "Lead outreach with the implementation-risk framework and a small sample.",
+      "source_url": "https://fixture-ai.example.com/videos/implementation-guide",
+      "confidence": "Medium"
+    }
+  ],
+  "scores": {"commercial": 23, "content": 28, "source": 14, "reachability": 13, "timing": 13},
+  "sample": {
+    "source_url": "https://fixture-ai.example.com/videos/implementation-guide",
+    "source_title": "A Practical AI Implementation Guide",
+    "source_date": "2026-08-11",
+    "source_location": "00:08:20-00:13:40",
+    "core_idea": "AI implementation risk is reduced by defining process ownership before tool selection.",
+    "transformation_rationale": "Convert one clearly attributed lesson into a useful standalone post; no direct quotation is used.",
+    "linkedin_post": "Most AI implementation failures do not begin with the model. They begin when nobody owns the process being automated. Before selecting a tool, name the decision owner, the exception path, and the measure of success. That makes the technology serve the operation—not the other way around.",
+    "carousel_concept": "Hook: Before you choose an AI tool, answer these 3 ownership questions. Slides: failed assumption; decision owner; exception owner; success measure; implementation checklist. CTA: Save this before your next automation project."
+  },
+  "outreach": {
+    "primary_message": "Your implementation guide's point about defining process ownership before choosing tools stood out. It contains several useful standalone lessons, while the fixture distribution shows only a link back to the full video. I drafted one short post and a carousel concept from that section. Would it be useful if I sent them over?",
+    "alternative_message": "I pulled one practical idea from your implementation guide—the ownership step before tool selection—and mapped it into a post plus carousel outline. Happy to send the small sample if useful.",
+    "recommended_channel": "linkedin",
+    "angle_reason": "It references a specific framework in the recorded source and a concrete distribution opportunity.",
+    "source_referenced": "https://fixture-ai.example.com/videos/implementation-guide#t=500",
+    "sample_exists": true,
+    "desired_next_action": "Human review and send"
+  }
+}
+

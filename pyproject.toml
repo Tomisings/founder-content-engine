@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "founder-content-engine"
+version = "0.1.0"
+description = "Evidence-first prospecting and sales feedback MVP"
+requires-python = ">=3.11"
+dependencies = [
+    "gunicorn>=23,<24; platform_system != 'Windows'",
+    "psycopg[binary]>=3.2,<4",
+]
+
+[project.scripts]
+prospect = "founder_content_engine.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.data-files]
+config = ["config/*.yaml"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

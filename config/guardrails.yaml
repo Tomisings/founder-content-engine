@@ -1,0 +1,9 @@
+{
+  "human_approval_required": true,
+  "automatic_social_sending": false,
+  "public_information_only": true,
+  "never_invent": ["revenue", "pricing", "quotes", "customer counts", "business size", "contact details"],
+  "claim_types": ["fact", "inference", "recommendation"],
+  "confidence_levels": ["High", "Medium", "Low"]
+}
+

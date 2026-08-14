@@ -1,0 +1,40 @@
+__pycache__/
+*.py[cod]
+.coverage
+.pytest_cache/
+.venv/
+.cloud-check/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Secrets and machine-local credentials. Keep the example contract tracked.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+credentials*.json
+secrets*.json
+token*.json
+cookies*.json
+*.session
+
+# Operational CRM data is migrated to the hosted database, never Git.
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite
+*.sqlite3
+backups/
+data/real-prospects*.json
+reports/validation/
+
+# Local editor/OS state.
+.DS_Store
+Thumbs.db

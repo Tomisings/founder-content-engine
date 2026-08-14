@@ -1,0 +1,8 @@
+{
+  "structure": ["specific source", "observed insight", "distribution opportunity", "transformation", "low-friction CTA"],
+  "sample_default": ["one LinkedIn post", "one carousel concept"],
+  "sample_grade": "A",
+  "max_samples_per_batch": 5,
+  "auto_send": false
+}
+

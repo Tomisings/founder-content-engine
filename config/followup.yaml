@@ -1,0 +1,4 @@
+{
+  "days_after_initial_outreach": [3, 7],
+  "stop_events": ["REPLY_RECEIVED", "DO_NOT_CONTACT", "DISQUALIFIED", "LOST", "CALL_BOOKED", "PROPOSAL_SENT", "WON"]
+}

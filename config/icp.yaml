@@ -1,0 +1,32 @@
+{
+  "market": "AI / Automation Experts",
+  "priorities": [
+    "AI consultants",
+    "AI implementation consultants",
+    "AI automation agency founders",
+    "AI educators with commercial offers",
+    "B2B AI experts",
+    "founder-led AI service companies",
+    "selected AI SaaS founders with personal brands"
+  ],
+  "preferred_signals": [
+    "clear commercial offer",
+    "founder-led acquisition",
+    "recent activity",
+    "substantive long-form source content",
+    "visible under-distribution",
+    "legitimate public contact route"
+  ],
+  "reject": [
+    "generic motivation or meme account",
+    "hobby creator or student without a commercial offer",
+    "inactive or dormant founder",
+    "no identifiable expert",
+    "professional content repurposing provider",
+    "already excellent multi-channel repurposing",
+    "no usable long-form source",
+    "inaccessible celebrity",
+    "no credible reason to invest in a 500 USD service"
+  ]
+}
+
