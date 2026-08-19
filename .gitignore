@@ -8,6 +8,8 @@ venv/
 dist/
 build/
 *.egg-info/
+node_modules/
+.netlify/
 
 # Secrets and machine-local credentials. Keep the example contract tracked.
 .env
